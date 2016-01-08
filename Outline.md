@@ -1,16 +1,16 @@
 1- Intro including the specifications and physics requirements  
 2- Calorimeter lay-out  
-  - everything from the crystals to the APD  
-  - HV system and slow control    
-  - Electronics and read-out (shorty summary + reference to the previous article)
-  - LED monitoring  
+  a. everything from the crystals to the APD  
+  b. HV system and slow control    
+  c. Electronics and read-out (shorty summary + reference to the previous article)
+  d. LED monitoring  
 
 3- Calorimeter performance  
-  - simulations  
-  - time calibration  
-  - energy calibration  
-  - position  
-  - edge effect  
+  a. simulations  
+  b. time calibration  
+  c. energy calibration  
+  d. position  
+  e. edge effect  
 
 4- (optional) SVT-ECal matching (time coincidences, position and energy differences)  
 
