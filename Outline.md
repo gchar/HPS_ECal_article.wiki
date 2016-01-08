@@ -4,6 +4,7 @@
   - HV system and slow control    
   - Electronics and read-out (shorty summary + reference to the previous article)
   - LED monitoring  
+
 3- Calorimeter performance  
   - simulations  
   - time calibration  
