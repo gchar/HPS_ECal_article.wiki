@@ -1,6 +1,6 @@
 1- Intro including the specifications and physics requirements  
 
-2- Calorimeter lay-out  
+2- Calorimeter layout  
     a. everything from the crystals to the APD  
     b. HV system and slow control     
     c. Electronics and read-out (shorty summary + reference to the previous article)
