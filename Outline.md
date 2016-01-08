@@ -13,6 +13,8 @@
     d. position  
     e. edge effect  
 
-4- (optional) SVT-ECal matching (time coincidences, position and energy differences)  
+4- Trigger performance  
 
-5- Summary of performances (energy, position and time resolutions, gain stability, trigger)  
+5- (optional) SVT-ECal matching (time coincidences, position and energy differences)  
+
+6- Summary of performances (energy, position and time resolutions, gain stability, trigger)  
