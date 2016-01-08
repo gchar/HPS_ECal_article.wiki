@@ -11,5 +11,7 @@
   - energy calibration  
   - position  
   - edge effect  
+
 4- (optional) SVT-ECal matching (time coincidences, position and energy differences)  
+
 5- Summary of performances (energy, position and time resolutions, gain stability, trigger)  
