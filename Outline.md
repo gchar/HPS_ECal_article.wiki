@@ -3,7 +3,7 @@
 2- Calorimeter layout  
     a. everything from the crystals to the APD  
     b. HV system and slow control     
-    c. Electronics and read-out (shorty summary + reference to the previous article)
+    c. Electronics and read-out (short summary + reference to the previous article)  
     d. LED monitoring  
 
 3- Calorimeter performance  
