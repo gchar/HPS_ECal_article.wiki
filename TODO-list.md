@@ -1,4 +1,5 @@
-Here is a TODO list to keep track of what remains to be done on the article.  
+Here is a TODO list to keep track of what remains to be done on the article. 
+* Add expected performance in the introduction 
 * Complete energy resolution and calibration section  
 * Complete LED system section  
 * Write a proper conclusion  
